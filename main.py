@@ -1,9 +1,17 @@
 from app import create_app
-import  os
+import os
 from dotenv import load_dotenv
 
 load_dotenv()
+
 app = create_app()
 
-if __name__ == "__main__":
+
+# course content
+@app.route("/")
+def home():
+    # return "My api is working"
+    return "This api test is working"
+
+if __name__ == '__main__':
     app.run(debug=True)
