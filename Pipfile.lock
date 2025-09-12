@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "621808da6db0d4610fda02a5594828fee50bf82802ce996c549b28db94d4f64a"
+            "sha256": "7ddf1aefc748f20023d66d0347000c01a9bc105479d23062933edf7c7ebdc5a9"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -142,13 +142,6 @@
             ],
             "markers": "python_version >= '3.7'",
             "version": "==3.1.6"
-        },
-        "jsonify": {
-            "hashes": [
-                "sha256:f340032753577575e9777835809b283fdc9b251867d5d5600389131647f8bfe1"
-            ],
-            "index": "pypi",
-            "version": "==0.5"
         },
         "mako": {
             "hashes": [
